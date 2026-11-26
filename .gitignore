@@ -44,3 +44,5 @@ fp-info-cache
 *fp-lib-table
 KiCad/production/
 KiCad/fabrication-toolkit-options.json
+KiCad/.history_trim
+KiCad/fp-lib-table
