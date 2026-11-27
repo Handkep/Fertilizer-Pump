@@ -1563,6 +1563,18 @@
 		(uuid "ae2ebe48-2e18-40cc-95c6-7a7b78ca6dd0")
 	)
 	(no_connect
+		(at 129.54 50.8)
+		(uuid "af23c8a4-65de-499b-9c6a-b1735e35f9dc")
+	)
+	(no_connect
+		(at 59.69 50.8)
+		(uuid "b28d7853-8c98-4dbf-ae9c-a7685896688d")
+	)
+	(no_connect
+		(at 194.31 50.8)
+		(uuid "c89fd7d2-2286-4d1f-9a18-468686fc3eab")
+	)
+	(no_connect
 		(at 260.35 55.88)
 		(uuid "d39b695b-1707-4338-aa07-4a6c522533c1")
 	)
@@ -1573,6 +1585,10 @@
 	(no_connect
 		(at 260.35 53.34)
 		(uuid "d74ae7b9-bdc8-429b-ac45-31ca6d253b0f")
+	)
+	(no_connect
+		(at 260.35 50.8)
+		(uuid "dadb4dd5-3423-457e-94d4-f9af5c652a57")
 	)
 	(no_connect
 		(at 313.69 63.5)
@@ -2710,30 +2726,6 @@
 			)
 		)
 	)
-	(global_label "DRIV4.DIAG"
-		(shape input)
-		(at 261.62 50.8 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "53beb95f-f120-436e-b595-122181d2ca2e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.8863 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "DRIV.UART"
 		(shape input)
 		(at 237.49 46.99 180)
@@ -2875,30 +2867,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "DRIV3.DIAG"
-		(shape input)
-		(at 195.58 50.8 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6d85b9f7-d809-4b79-9b90-3809e915607f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 208.8463 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -3091,30 +3059,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "DRIV2.DIAG"
-		(shape input)
-		(at 130.81 50.8 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "89add5be-7170-4ccb-a203-ab5c315d9872")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 144.0763 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -3331,30 +3275,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "DRIV1.DIAG"
-		(shape input)
-		(at 60.96 50.8 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9cbe1440-1269-4cb2-a2bf-ebf2878265d9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.2263 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
